@@ -1,0 +1,11 @@
+Generated Username [b15a51e4-4785-42bb-b8c0-b7a7202ad86f]
+Generated Password [iW8HMIt8fjDUVRkV3TUImRCfm8GZUcYO]
+
+"C:\spark\bin\spark-submit.cmd" --packages org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.0,mysql:mysql-connector-java:8.0.33 --conf spark.pyspark.python="C:\python310\python.exe" --conf spark.pyspark.driver.python="C:\python310\python.exe" "E:\projects\big_data_project\spark.py"
+
+python consumer.py
+
+python producer.py
+
+$['PM25']
+$['Station\_ID']  
